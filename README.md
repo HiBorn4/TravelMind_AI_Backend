@@ -12,59 +12,8 @@
 
 ---
 
-## 📸 Screenshots
-
-> **Note for setup:** Replace the placeholders below with actual screenshots from your running instance.
-
-### Chat Interface
-<!-- Replace with your screenshot -->
-```
-📷  assets/screenshots/01-chat-interface.png
-    Capture: Full browser window showing the chat UI with sidebar, a multi-turn
-    conversation, intent tags, and source citations visible.
-```
-![Chat Interface](assets/screenshots/01-chat-interface.png)
-
-### Itinerary Planning
-<!-- Replace with your screenshot -->
-```
-📷  assets/screenshots/02-itinerary.png
-    Capture: A conversation asking for a multi-day trip plan, with the AI
-    auto-generating an itinerary and the sidebar showing the active trip.
-```
-![Itinerary Planning](assets/screenshots/02-itinerary.png)
-
-### Multilingual Support
-<!-- Replace with your screenshot -->
-```
-📷  assets/screenshots/03-multilingual.png
-    Capture: Side-by-side of the same question asked in two different languages,
-    showing the AI detecting and responding in the user's language.
-```
-![Multilingual](assets/screenshots/03-multilingual.png)
-
 ### System Architecture
 ![Architecture](assets/architecture.svg)
-
----
-
-## 🎥 Demo
-
-> **Suggested screen recording (2–3 minutes):**
->
-> 1. Show the app loading and the WebSocket connecting (status dot goes green)
-> 2. Ask: *"What are the best restaurants near the old town?"* — show streaming response + intent tag
-> 3. Ask: *"What's the weather today?"* — show web search being triggered
-> 4. Ask: *"Plan a 2-day trip with hotels and attractions"* — show itinerary auto-saving
-> 5. Switch language in the top nav, ask the same question in Romanian/Russian
-> 6. Click "Smart Sync" and show the knowledge base updating
->
-> **Recommended tools:** [OBS Studio](https://obsproject.com) (free) or macOS Screen Recording
-
-<!-- Replace the link below with your actual demo -->
-```
-🎥  assets/demo.gif  or  https://youtu.be/your-demo-link
-```
 
 ---
 
@@ -177,7 +126,7 @@ travelmind-ai/
 ### 1. Clone & Configure
 
 ```bash
-git clone https://github.com/your-username/travelmind-ai.git
+git clone https://github.com/hiborn4/TravelMind_AI_Backend.git
 cd travelmind-ai
 
 cp .env.example .env
