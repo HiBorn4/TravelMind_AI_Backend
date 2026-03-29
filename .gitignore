@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+!.env.example
+
+# Database
+*.db
+*.sqlite
+
+# Logs
+data/logs/
+*.log
+
+# GPTCache
+gptcache_data/
+
+# Models / Large Files
+app/schemas/models/bm25_params.pkl
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Docker
+*.override.yml
